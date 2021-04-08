@@ -1,3 +1,14 @@
+Google Chrome 83.0.4103.116 
+
+1-whereis google-chrome
+google-chrome: /usr/bin/google-chrome /usr/share/man/man1/google-chrome.1.gz
+
+2-
+
+
+
+***
+
 1- /opt/$ mkdir WebDriver/bin
 
 2- Cree el path en /opt/WebDriver/bin 
@@ -12,6 +23,8 @@
 6- chmod -x ~/chromedriver
 
 7- sudo mv ~/chromedriver    /urs/local/share/chromedriver
+
+8- sudo ln -s /usr/local/share/chromedriver /usr/bin/chromedriver
 
 
 
