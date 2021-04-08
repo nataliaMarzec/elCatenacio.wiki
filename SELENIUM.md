@@ -1,9 +1,10 @@
-Google Chrome 83.0.4103.116 
-
-1-whereis google-chrome
+1- `whereis google-chrome`
 google-chrome: /usr/bin/google-chrome /usr/share/man/man1/google-chrome.1.gz
 
-2-
+
+Google Chrome 83.0.4103.116 
+
+
 
 
 
